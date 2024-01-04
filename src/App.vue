@@ -1,30 +1,28 @@
 <template>
+
   <header>
-    <div style="" class="wrapper">
+    <img alt="Vue logo" class="logo" src="@/assets/logo.svg" width="125" height="125" />
+
+    <div class="wrapper">
+      <HelloWorld msg="You did it!" />
     <!-- arca -->
       <div class="imgContainer" @mousemove="updateClipPathStyle">
         <img :style="[imgStyling]" src="./assets/ARCA.jpeg" 
         />
-        <img :style="[clipPathStyle,imgStyling,imgFilter]" 
+        <img :style="[clipPathStyle, imgStyling, imgFilter]" 
         src="./assets/Screen-Shot-2021-10-04-at-18.00.40.png" 
         />
       </div>
-      
-
-      <!-- <div class="cursor" :style="cursorStyle"></div> -->
-
-      <!-- <nav>
-        <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
-      </nav> -->
     </div>
   </header>
 
   <!-- <RouterView /> -->
 </template>
+
 create circle svg at each mousehover event?
 <script setup>
 import { ref, computed, onMounted } from 'vue';
+import HelloWorld from './components/HelloWorld.vue'
 // import { RouterLink, RouterView } from 'vue-router'
 
 const imgStyling = ({width:'100vw'})
@@ -41,27 +39,11 @@ const updateClipPathStyle = (e) => {
 
 };
 
-
-
 </script>
 
 
 
 <style scoped>
-
-/* .cursor {
-  position: fixed;
-  border-radius: 50%;
-  pointer-events: none; 
-  mix-blend-mode: difference;
-} */
-
-/* .controls {
-  position: fixed;
-  bottom: 10px;
-  left: 10px;
-} */
-
 .imgContainer {
   position: relative;
 }
@@ -75,4 +57,6 @@ img {
 .wrapper {
   position:relative;
 }
+
+
 </style>

@@ -5,6 +5,42 @@ import Afilasi from './components/Afilasi.vue';
 import SSense from './components/SSense.vue';
 // import { RouterLink, RouterView } from 'vue-router'
 
+var x = ref()
+var x1 = ref()
+
+function display_c() {
+  setTimeout(display_ct, 1000);
+}
+const sunIconStyling = ref({display:"block"})
+
+function display_ct() {
+  x.value = new Date();
+
+  var month=x.value.getMonth()+1;
+  var day=x.value.getDate();
+  var year=x.value.getFullYear();
+  var hour=x.value.getHours();
+  var minute=x.value.getMinutes();
+  var second=x.value.getSeconds();
+  if (hour > 5 && hour < 16 ){
+    let daylight = sunIconStyling.value.display;
+  console.log(daylight)
+    daylight = "block"
+    console.log(daylight)
+  }
+  if(hour <10 ){hour='0'+hour;}
+  if(minute <10 ) {minute='0' + minute; }
+  if(second<10){second='0' + second;}
+  if (month <10 ){month='0' + month;}
+  if (day <10 ){day='0' + day;}
+  if (month==="01"){month="JAN"}
+
+    x1.value = hour + ":" + minute + ":" + second + " " + month + " " + day +  " " + year;
+    display_c();
+}
+
+display_ct()
+
 function getImageUrl(name) {
   return new URL(`../assets/${name}.jpg`, 
   import.meta.url).href
@@ -35,10 +71,18 @@ console.log(imgUrlsObject.ssense[0])
 
 
     <div class="wrapper">
-      <img alt="Vue logo" class="logo" 
-      src="@/assets/JasLogoSmall0.svg" 
-      width="15" height="15" />
-      <HelloWorld msg="offline" />
+      <img alt="Offline Logo" class="logo" 
+      src="@/assets/jassy.jpg" 
+      width="22" height="25"
+       />
+      <h3 class="about">Jesse Katabarwa is a creative technologist, an art director, type designer working in the field of visual inter-arts. His work has been exhibited as part of the 100 beste plakate exhibition that took place in Austria, Switzerland and at the Kulturforum in Berlin. He’s been awarded for best student work at the Weltformat 14 Plakatfestival in Luzern, Switzerland. His work has been published by multiple magazines such has Pica, Tunica, IDpure, HORT 20 years Comic and Mold Magazine. Some of his work has been screened at Centre Phi, Centre de Design and at la Cinémathèque Québécoise. During his time at SSENSE he was part of an highly creative and radical thinking team and realized projects at the frontier of technology, culture and fashion working with international clients such as David Chipperfield Architects. Worked on an array of activations from visual communication to wayfinding, rebranding, editorial and art direction. Selected clients include Arca, Reebok, Drake Scorpio Tour, Virgil Abloh, SSENSE and 032c.</h3>
+    <!-- <HelloWorld msg="jas.offline" /> -->
+    <div class="time">
+      <!-- automate sunIcon so it rize at the edge of image below -->
+     <img alt="sunIcon" src="./assets/sunIcon.svg" width="18" height="101"
+     :style="sunIconStyling"/> {{ x1 }}
+    </div>
+
       <Afilasi />
       <SSense />
     <!-- <CoverImg /> -->
@@ -61,22 +105,30 @@ console.log(imgUrlsObject.ssense[0])
 
 
 <style scoped>
-/* .imgContainer {
-  position: relative;
-} */
-
-/* img {
+.logo {
+  position:fixed;
+  top: 5px;
+  left:5px;
+}
+.about {
   position: absolute;
-  top: 50px;
-  left: 50px;
-} */
-
+  top:5px;
+  left:35px;
+  font-family: Helvetica, Arial, sans-serif ;
+  line-height: 1.34;
+}
+.time {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  top:160px;
+  left:87vw;
+}
 .wrapper{
   position: relative;
-}
-
-.wrapper {
-  position:relative;
+  /* padding: 25px 5px 5px 50px */
+  margin-top  : 50px;
+  margin-bottom: 50px;
 }
 
 

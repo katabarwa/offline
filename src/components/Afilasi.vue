@@ -9,7 +9,7 @@ const updateClipPathStyle = (e) => {
   const y = e.clientY;
   console.log(clipPathStyle.value, "clippathvalue")
   clipPathStyle.value = {
-    clipPath: `circle(100px at ${x}px ${y}px`
+    clipPath: `circle(300px at ${x}px ${y}px`
   };
 
 };
@@ -31,29 +31,28 @@ function getImageUrl(name) {
   return new URL(`../assets/${name}.jpg`, import.meta.url).href
   } 
   
-const imgStylingObject = {width: "100vw", height: "70vh", position: "absolute",
-                          top: "65px", left: "35px",mixBlendMode: 'difference',
+const imgStylingObject = {width: "97vw", height: "90vh", position: "absolute",
+                          top: "185px", left: "35px",mixBlendMode: 'difference',
                           overflow: "hidden", objectFit: "cover"}
-const imgFilter = ({mixBlendMode: 'normal'})
-const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA"],
+const imgFilter = ({mixBlendMode: 'difference'})
+const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA","afialsi-elombe005", 
+"afilasi-Genesis", "afilasi-odder", "afilasi-Spread170"],
                   ssense:["SSENSE-arca-Cover","SSENSE-margiela"]}) 
-const afilasiH3 = {position: "absolute", top: "77vh", left: "35px"}
- 
-  
-
+const afilasiH3 = {position: "fixed", bottom: "35px", left: "35px"}
 </script>
+
 <template>
-    <div class="coverImg" 
+<div class="coverImg" 
     @mousemove="updateClipPathStyle"
     @mouseleave="removeClipPath"
-    >
-      <img :style=imgStylingObject :src=getImageUrl(coverImgs.afilasi[0]) @click="counter()" />
-      <img :style="[imgStylingObject, clipPathStyle]" :src=getImageUrl(coverImgs.afilasi[1]) @click="counter()" />
+     >
+      <img :style=imgStylingObject :src=getImageUrl(coverImgs.afilasi[imgClicks+1]) />
+      <img @click=counter() :style="[imgStylingObject, clipPathStyle]" :src=getImageUrl(coverImgs.afilasi[imgClicks])  />
 
-    </div>
+</div>
     <h3 :style= afilasiH3 >
         Black Experience Isn't A Spectacle is an Afrocentric Referential Catalog, Concept & Design by 
         <a href="https://j-uk.art" target="_blank" rel="noopener">j-uk.art</a>
-      </h3>
+   </h3>
   </template>
 

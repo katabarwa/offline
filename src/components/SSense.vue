@@ -9,16 +9,20 @@ const updateClipPathStyle = (e) => {
   const y = e.clientY;
   console.log(clipPathStyle.value, "clippathvalue")
   clipPathStyle.value = {
-    clipPath: `circle(100px at ${x}px ${y}px`
+    clipPath: `circle(300px at ${x}px ${y-150}px`
   };
 
 };
+
+function removeClipPath() {
+  clipPathStyle.value = ""
+}
 
 function counter() {
 console.log("+1")
   imgClicks++
 console.log(imgClicks)
-  if (imgClicks === 5) {
+  if (imgClicks === 3) {
       imgClicks = 0
   }
 }
@@ -32,23 +36,25 @@ function getImageUrl(name) {
  
 
 
-const imgStylingObject = {width: "100vw", height: "70vh", position: "absolute",
-                          top: "83vh", left: "35px", mixBlendMode: 'difference', 
+const imgStylingObject = {width: "97vw", height: "90vh", position: "absolute",
+                          top: "120vh", left: "35px", mixBlendMode: 'difference', 
                           overflow: "hidden", objectFit: "cover"}
 const imgFilter = ({mixBlendMode: 'difference'})
 const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA"],
-                  ssense:["SSENSE-arca-Cover","SSENSE-margiela"]}) 
-const ssenseH3 = {position: "absolute", top: "142vh", left: "35px"}
+                  ssense:["SSENSE-arca-Cover","SSENSE-margiela","SSENSE-arcadia"]}) 
+const ssenseH3 = {position: "fixed", bottom: "15px", left: "35px"}
  
   
 
 </script>
 <template>
     <div class="coverImg" 
+    @mousemove="updateClipPathStyle"
+    @mouseleave="removeClipPath"
+    >
     
-    @mousemove="updateClipPathStyle">
-      <img :style=imgStylingObject :src=getImageUrl(coverImgs.ssense[1]) @click="counter()" />
-      <img :style="[imgStylingObject, clipPathStyle]" :src=getImageUrl(coverImgs.ssense[0]) @click="counter()" />
+      <img :style=imgStylingObject :src=getImageUrl(coverImgs.ssense[imgClicks+1]) />
+      <img @click=counter() :style="[imgStylingObject, clipPathStyle]" :src=getImageUrl(coverImgs.ssense[imgClicks])  />
 
     </div>
     <h3 :style="ssenseH3">

@@ -36,13 +36,13 @@ function getImageUrl(name) {
  
 
 
-const imgStylingObject = {width: "97vw", height: "90vh", position: "absolute",
-                          top: "120vh", left: "35px", mixBlendMode: 'difference', 
+const imgStylingObject = {width: "60vw", height: "60vh", position: "absolute",
+                          top: "90vh", left: "35px", mixBlendMode: 'difference', 
                           overflow: "hidden", objectFit: "cover"}
 const imgFilter = ({mixBlendMode: 'difference'})
 const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA"],
                   ssense:["SSENSE-arca-Cover","SSENSE-margiela","SSENSE-arcadia"]}) 
-const ssenseH3 = {position: "fixed", bottom: "15px", left: "35px"}
+const ssenseH3 = {position: "fixed", bottom: "1.5vh", left: "63.5vw", lineHeight: 1.14, fontSize: "12px"}
  
   
 

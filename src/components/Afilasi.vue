@@ -31,14 +31,14 @@ function getImageUrl(name) {
   return new URL(`../assets/${name}.jpg`, import.meta.url).href
   } 
   
-const imgStylingObject = {width: "97vw", height: "90vh", position: "absolute",
+const imgStylingObject = {width: "60vw", height: "60vh", position: "absolute",
                           top: "185px", left: "35px",mixBlendMode: 'difference',
                           overflow: "hidden", objectFit: "cover"}
 const imgFilter = ({mixBlendMode: 'difference'})
 const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA","afialsi-elombe005", 
 "afilasi-Genesis", "afilasi-odder", "afilasi-Spread170"],
                   ssense:["SSENSE-arca-Cover","SSENSE-margiela"]}) 
-const afilasiH3 = {position: "fixed", bottom: "35px", left: "35px"}
+const afilasiH3 = {position: "absolute", top: "78vh", left: "63.5vw", lineHeight: 1.14, fontSize: "12px", width: "25vw"}
 </script>
 
 <template>

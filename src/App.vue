@@ -116,6 +116,8 @@ console.log(imgUrlsObject.ssense[0])
   left:35px;
   font-family: Helvetica, Arial, sans-serif ;
   line-height: 1.34;
+  letter-spacing:1px;
+  width:89vw;
 }
 .time {
   display: flex;

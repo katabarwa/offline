@@ -1,5 +1,6 @@
 <script setup>
 import {ref} from 'vue';
+  
 
 const clipPathStyle = ref({})
 let imgClicks = 0
@@ -9,7 +10,7 @@ const updateClipPathStyle = (e) => {
   const y = e.clientY;
   console.log(clipPathStyle.value, "clippathvalue")
   clipPathStyle.value = {
-    clipPath: `circle(300px at ${x}px ${y-150}px`
+    clipPath: `circle(300px at ${x}px ${y-50}px`
   };
 
 };
@@ -58,7 +59,7 @@ const ssenseH3 = {position: "fixed", bottom: "1.5vh", left: "63.5vw", lineHeight
 
     </div>
     <h3 :style="ssenseH3">
-        SSENSE signage developed during the rebranding of the company under the tutorship of Director Eric Hu and Art Director Matthew Tsang
+        SSENSE signage developed during the rebranding of the company under the tutorship of Director Eric Hu and Art Director Matthew Tsang. More to see at
         <a href="https://j-uk.art" target="_blank" rel="noopener">j-uk.art</a>
       </h3>
 </template>

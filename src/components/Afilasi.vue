@@ -9,7 +9,7 @@ const updateClipPathStyle = (e) => {
   const y = e.clientY;
   console.log(clipPathStyle.value, "clippathvalue")
   clipPathStyle.value = {
-    clipPath: `circle(300px at ${x}px ${y}px`
+    clipPath: `circle(300px at ${x-70}px ${y}px`
   };
 
 };

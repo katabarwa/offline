@@ -10,7 +10,7 @@ const updateClipPathStyle = (e) => {
   const y = e.clientY;
   console.log(clipPathStyle.value, "clippathvalue")
   clipPathStyle.value = {
-    clipPath: `circle(300px at ${x}px ${y-50}px`
+    clipPath: `circle(100px at ${x}px ${y-300}px`
   };
 
 };
@@ -37,13 +37,14 @@ function getImageUrl(name) {
  
 
 
-const imgStylingObject = {width: "60vw", height: "60vh", position: "absolute",
+const imgStylingObject = {width: "66.5vw", height: "60vh", position: "absolute",
                           top: "90vh", left: "35px", mixBlendMode: 'difference', 
                           overflow: "hidden", objectFit: "cover"}
 const imgFilter = ({mixBlendMode: 'difference'})
 const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA"],
                   ssense:["SSENSE-arca-Cover","SSENSE-margiela","SSENSE-arcadia"]}) 
-const ssenseH3 = {position: "fixed", bottom: "1.5vh", left: "63.5vw", lineHeight: 1.14, fontSize: "12px"}
+const ssenseH3 = {position: "fixed", bottom: "5px", left: "66.5vw", lineHeight: 1.14, fontSize: "12px",
+paddingLeft:"35px", marginLeft:"5px"}
  
   
 

@@ -9,7 +9,7 @@ const updateClipPathStyle = (e) => {
   const y = e.clientY;
   console.log(clipPathStyle.value, "clippathvalue")
   clipPathStyle.value = {
-    clipPath: `circle(300px at ${x-70}px ${y}px`
+    clipPath: `circle(100px at ${x}px ${y-180}px`
   };
 
 };
@@ -31,14 +31,15 @@ function getImageUrl(name) {
   return new URL(`../assets/${name}.jpg`, import.meta.url).href
   } 
   
-const imgStylingObject = {width: "60vw", height: "60vh", position: "absolute",
+const imgStylingObject = {width: "66.5vw", height: "60vh", position: "absolute",
                           top: "185px", left: "35px",mixBlendMode: 'difference',
                           overflow: "hidden", objectFit: "cover"}
 const imgFilter = ({mixBlendMode: 'difference'})
 const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA","afialsi-elombe005", 
 "afilasi-Genesis", "afilasi-odder", "afilasi-Spread170"],
                   ssense:["SSENSE-arca-Cover","SSENSE-margiela"]}) 
-const afilasiH3 = {position: "absolute", top: "78vh", left: "63.5vw", lineHeight: 1.14, fontSize: "12px", width: "25vw"}
+const afilasiH3 = {position: "absolute", top: "64vh", left: "66.5vw", lineHeight: 1.14, fontSize: "12px", width: "25vw",
+paddingLeft:"35px", marginLeft:"5px"}
 </script>
 
 <template>

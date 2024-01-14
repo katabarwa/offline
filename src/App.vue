@@ -125,7 +125,7 @@ console.log(imgUrlsObject.ssense[0])
 }
 .about {
   position: absolute;
-  top:5px;
+  top:-25px;
   left:35px;
   font-family: Helvetica, Arial, sans-serif ;
   line-height: 1.34;
@@ -165,7 +165,7 @@ console.log(imgUrlsObject.ssense[0])
       width:80vw;
       display: block;
       position: absolute;
-      top:0;
+      top:-20px;
       left: 35px;
       font-family: Helvetica, Arial, sans-serif ;
       line-height: 1.34;

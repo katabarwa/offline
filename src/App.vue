@@ -171,6 +171,7 @@ a:link .logo, a:active .logo, a:hover .logo, a:visited .logo {
 
  .logo:hover {
 filter: var(--link);
+border: 1px solid white;
 
   }
 
@@ -179,7 +180,7 @@ filter: var(--link);
   position: fixed;
   z-index: 6;
   top:-8px;
-  right: 5px;
+  left: 45px;
   color: var(--color-text);
 }
 
@@ -189,22 +190,22 @@ filter: var(--link);
   filter: var(--link);
 }
 
-a:link {
+h3 a:link {
   color: var(--color-text);
 }
 
- a:visited {
+ h3 a:visited {
   text-decoration: none;
   color: var(--color-text);
 }
 
- a:hover  {
+ h3 a:hover  {
   text-decoration: underline;
   color: var(--txtColor);
   filter: var(--link);
 }
 
- a:active {
+ h3 a:active {
   text-decoration: underline;
   color: var(--color-text);
 }
@@ -227,7 +228,9 @@ a:link {
   flex-direction: row;
   justify-content:end;
   align-items: center;
-  position: relative;
+  position: absolute;
+  top:5px;
+  right:5px;
 }
 
 

@@ -77,7 +77,9 @@ onMounted(() => {
       <a  href="https://www.instagram.com/jas.offline/"> 
         <img alt="Offline Logo" class="logo" src="@/assets/jassy.jpg" height="25"/>
       </a>
-      <h1 class="email"><a href="mailto: jessekatabarwa@cloud.com" target="_blank" rel="noopener" data-v-f8cc7ac7="">@</a></h1>
+      <h1 class="email">
+        <a href="mailto: jessekatabarwa@cloud.com" target="_blank" rel="noopener" data-v-f8cc7ac7="">@</a>
+      </h1>
 
       
       <div class="aboutTimeWrapper">
@@ -150,6 +152,7 @@ main {
 
 .logo{
   z-index: 5;
+  cursor: pointer;
 }
 
 a:link .logo, a:active .logo, a:hover .logo, a:visited .logo {
@@ -167,12 +170,14 @@ a:link .logo, a:active .logo, a:hover .logo, a:visited .logo {
   }
 
  .logo:hover {
-filter: invert(1);
+filter: var(--link);
 
   }
 
+
 .email a:link {
   position: fixed;
+  z-index: 6;
   top:-8px;
   right: 5px;
   color: var(--color-text);
@@ -193,7 +198,7 @@ a:link {
   color: var(--color-text);
 }
 
- a:hover {
+ a:hover  {
   text-decoration: underline;
   color: var(--txtColor);
   filter: var(--link);

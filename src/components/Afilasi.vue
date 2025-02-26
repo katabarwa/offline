@@ -46,7 +46,7 @@ const imgStylingObject2 = {width: "66.5vw", height: "60vh", position: "absolute"
                           overflow: "hidden", objectFit: "cover"}
 const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA","afialsi-elombe005", 
 "afilasi-Genesis", "afilasi-odder", "afilasi-Spread170"]}) 
-const afilasiH3 = {position: "absolute", top: "46vh", left: "67vw", lineHeight: 1.14, fontSize: "12px", width: "25vw",
+const afilasiH3 = {position: "absolute", top: "42vh", left: "67vw", lineHeight: 1.14, fontSize: "12px", width: "25vw",
 paddingLeft:"35px", marginLeft:"5px"}
 </script>
 

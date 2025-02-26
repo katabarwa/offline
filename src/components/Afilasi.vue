@@ -2,14 +2,22 @@
 import {ref, computed, onMounted } from 'vue';
 
 const clipPathStyle = ref({})
-let imgClicks = 0
+const imgClicks = ref(0);
 
 const updateClipPathStyle = (e) => {
-  const x = e.clientX;
-  const y = e.clientY;
-  console.log(clipPathStyle.value, "clippathvalue")
+  // Get mouse position relative to viewport
+
+  const element = e.currentTarget;
+  const rect = element.getBoundingClientRect();
+  const x = e.clientX - rect.left; // X relative to element
+  const y = e.clientY - rect.top;  // Y relative to element
+
+  // Set Y offset as percentage of window height
+  const offsetPercentage = 35; // 25% of window height
+  const offsetY = (offsetPercentage / 100) * window.innerHeight;
+
   clipPathStyle.value = {
-    clipPath: `circle(100px at ${x}px ${y-180}px`
+    clipPath: `circle(100px at ${x}px ${y - offsetY}px)`
   };
 };
 
@@ -19,10 +27,10 @@ function removeClipPath() {
 
 function counter() {
 console.log("+1")
-  imgClicks++
-console.log(imgClicks)
-  if (imgClicks === 5) {
-      imgClicks = 0
+  imgClicks.value++
+console.log(imgClicks.value)
+  if (imgClicks.value === 5) {
+      imgClicks.value = 0
   }
 }
 
@@ -31,24 +39,28 @@ function getImageUrl(name) {
   } 
   
 const imgStylingObject = {width: "66.5vw", height: "60vh", position: "absolute",
-                          top: "185px", left: "35px",mixBlendMode: 'difference',
+                          top: "42vh", left: "35px",
+                          overflow: "hidden", objectFit: "cover"}
+const imgStylingObject2 = {width: "66.5vw", height: "60vh", position: "absolute",
+                          top: "42vh", left: "35px", mixBlendMode:"difference",
                           overflow: "hidden", objectFit: "cover"}
 const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA","afialsi-elombe005", 
 "afilasi-Genesis", "afilasi-odder", "afilasi-Spread170"]}) 
-const afilasiH3 = {position: "absolute", top: "64vh", left: "66.5vw", lineHeight: 1.14, fontSize: "12px", width: "25vw",
+const afilasiH3 = {position: "absolute", top: "46vh", left: "67vw", lineHeight: 1.14, fontSize: "12px", width: "25vw",
 paddingLeft:"35px", marginLeft:"5px"}
 </script>
 
 <template>
+
 <div class="coverImg" 
     @mousemove="updateClipPathStyle"
     @mouseleave="removeClipPath"
      >
       <img :style=imgStylingObject :src=getImageUrl(coverImgs.afilasi[imgClicks+1]) />
-      <img @click=counter() :style="[imgStylingObject, clipPathStyle]" :src=getImageUrl(coverImgs.afilasi[imgClicks])  />
+      <img @click=counter() :style="[imgStylingObject2, clipPathStyle]" :src=getImageUrl(coverImgs.afilasi[imgClicks])  />
 
 </div>
-    <h3 :style= afilasiH3 >
+    <h3 id="h3" :style= afilasiH3 >
         Black Experience Isn't A Spectacle is an Afrocentric Referential Catalog, Concept & Design by 
         <a href="https://j-uk.art" target="_blank" rel="noopener">j-uk.art</a>
    </h3>

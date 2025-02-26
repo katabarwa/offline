@@ -48,6 +48,9 @@
     --color-heading: var(--vt-c-text-dark-1);
     --color-text: var(--vt-c-text-dark-2);
   }
+
+
+
 }
 
 *,
@@ -56,6 +59,15 @@
   box-sizing: border-box;
   margin: 0;
   font-weight: normal;
+}
+
+.email a:link{
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.email a:visited{
+  text-decoration: none;
 }
 
 body {

@@ -2,17 +2,24 @@
 import {ref} from 'vue';
   
 
-const clipPathStyle = ref({})
-let imgClicks = 0
+const clipPathStyle = ref({});
+const imgClicks = ref(0);
 
 const updateClipPathStyle = (e) => {
-  const x = e.clientX;
-  const y = e.clientY;
-  console.log(clipPathStyle.value, "clippathvalue")
-  clipPathStyle.value = {
-    clipPath: `circle(100px at ${x}px ${y-300}px`
-  };
+  // Get mouse position relative to viewport
 
+  const element = e.currentTarget;
+  const rect = element.getBoundingClientRect();
+  const x = e.clientX - rect.left; // X relative to element
+  const y = e.clientY - rect.top;  // Y relative to element
+
+  // Set Y offset as percentage of window height
+  const offsetPercentage = 130; // 25% of window height
+  const offsetY = (offsetPercentage / 100) * window.innerHeight;
+
+  clipPathStyle.value = {
+    clipPath: `circle(100px at ${x}px ${y - offsetY}px)`
+  };
 };
 
 function removeClipPath() {
@@ -20,11 +27,11 @@ function removeClipPath() {
 }
 
 function counter() {
-console.log("+1")
-  imgClicks++
-console.log(imgClicks)
-  if (imgClicks === 3) {
-      imgClicks = 0
+
+  imgClicks.value++
+console.log(imgClicks.value)
+  if (imgClicks.value === 3) {
+      imgClicks.value = 0
   }
 }
 
@@ -38,11 +45,14 @@ function getImageUrl(name) {
 
 
 const imgStylingObject = {width: "66.5vw", height: "60vh", position: "absolute",
-                          top: "90vh", left: "35px", mixBlendMode: 'difference', 
+                          top: "130vh", left: "35px", 
                           overflow: "hidden", objectFit: "cover"}
-const imgFilter = ({mixBlendMode: 'difference'})
-const coverImgs = ref({ssense:["SSENSE-arca-Cover","SSENSE-margiela","SSENSE-arcadia"]}) 
-const ssenseH3 = {position: "fixed", bottom: "5px", left: "66.5vw", lineHeight: 1.14, fontSize: "12px",
+
+const imgStylingObject2 = {width: "66.5vw", height: "60vh", position: "absolute",
+                          top: "130vh", left: "35px", mixBlendMode: 'difference', 
+                          overflow: "hidden", objectFit: "cover"}
+const coverImgs = ref({ssense:["SSENSE-arca-Cover","SSENSE-margiela","SSENSE-arcadia","SSENSE-arca-Cover"]}) 
+const ssenseH3 = {position: "fixed", bottom: "5px", left: "67vw", lineHeight: 1.14, fontSize: "12px",
 paddingLeft:"35px", marginLeft:"5px"}
  
   
@@ -55,7 +65,7 @@ paddingLeft:"35px", marginLeft:"5px"}
     >
     
       <img :style=imgStylingObject :src=getImageUrl(coverImgs.ssense[imgClicks+1]) />
-      <img @click=counter() :style="[imgStylingObject, clipPathStyle]" :src=getImageUrl(coverImgs.ssense[imgClicks])  />
+      <img @click=counter() :style="[imgStylingObject2, clipPathStyle]" :src=getImageUrl(coverImgs.ssense[imgClicks])  />
 
     </div>
     <h3 :style="ssenseH3">
@@ -63,6 +73,8 @@ paddingLeft:"35px", marginLeft:"5px"}
         <a href="https://j-uk.art" target="_blank" rel="noopener">j-uk.art</a>
       </h3>
 </template>
+
+
 
 
 

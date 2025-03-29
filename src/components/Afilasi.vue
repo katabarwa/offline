@@ -1,5 +1,5 @@
 <script setup>
-import {ref, computed, onMounted } from 'vue';
+import {ref } from 'vue';
 
 const clipPathStyle = ref({})
 const imgClicks = ref(0);
@@ -26,10 +26,10 @@ function removeClipPath() {
 }
 
 function counter() {
-console.log("+1")
+console.log(imgClicks.value)
   imgClicks.value++
 console.log(imgClicks.value)
-  if (imgClicks.value === 5) {
+  if (imgClicks.value === 6) {
       imgClicks.value = 0
   }
 }
@@ -44,10 +44,12 @@ const imgStylingObject = {width: "66.5vw", height: "60vh", position: "absolute",
 const imgStylingObject2 = {width: "66.5vw", height: "60vh", position: "absolute",
                           top: "42vh", left: "35px", mixBlendMode:"difference",
                           overflow: "hidden", objectFit: "cover"}
-const coverImgs = ref({afilasi:["afilasi-Cover","afilasi-DIAPHORA","afialsi-elombe005", 
-"afilasi-Genesis", "afilasi-odder", "afilasi-Spread170"]}) 
+const coverImgs = ref({afilasi:["afilasi-DIAPHORA","afilasi-Cover","afialsi-elombe005", 
+"afilasi-Genesis", "afilasi-odder", "afilasi-Spread170","afilasi-DIAPHORA"]}) 
 const afilasiH3 = {position: "absolute", top: "42vh", left: "67vw", lineHeight: 1.14, fontSize: "12px", width: "25vw",
 paddingLeft:"35px", marginLeft:"5px"}
+
+console.log(coverImgs.value.afilasi[5])
 </script>
 
 <template>

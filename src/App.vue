@@ -78,7 +78,7 @@ onMounted(() => {
         <img alt="Offline Logo" class="logo" src="@/assets/jassy.jpg" height="25"/>
       </a>
       <h1 class="email">
-        <a href="mailto: jessekatabarwa@cloud.com" target="_blank" rel="noopener" data-v-f8cc7ac7="">@</a>
+        <a href="mailto: jessekatabarwa@icloud.com" target="_blank" rel="noopener" data-v-f8cc7ac7="">@</a>
       </h1>
 
       

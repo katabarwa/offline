@@ -263,7 +263,7 @@ h3 a:link {
     }
 
     .email a:link {
-      position: absolute;
+      position: sticky;
       left:40px ;
       top:-8px;
     }

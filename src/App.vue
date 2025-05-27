@@ -248,9 +248,10 @@ h3 a:link {
     .sunIcon {
       position: relative;
 
-      
     }
-
+    .email {
+      position: fixed !important;
+    }
     .aboutPortrait {
       width:80vw;
       display: block;
@@ -263,7 +264,7 @@ h3 a:link {
     }
 
     .email a:link {
-      position: sticky;
+      position: fixed !important;
       left:40px ;
       top:-8px;
     }

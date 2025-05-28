@@ -70,7 +70,7 @@ paddingLeft:"35px", marginLeft:"5px"}
     </div>
     <h3 :style="ssenseH3">
         SSENSE signage developed during the rebranding of the company under the tutorship of Director Eric Hu and Art Director Matthew Tsang. More to see at
-        <a href="https://j-uk.art" target="_blank" rel="noopener">j-uk.art</a>
+        <a href="https://j-uk.art" rel="noopener">j-uk.art</a>
       </h3>
 </template>
 

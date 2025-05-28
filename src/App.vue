@@ -45,20 +45,19 @@ const detectSystemTheme = () => {
 // 3. Toggle function
 const toggleColorScheme = () => {
   isDarkMode.value = !isDarkMode.value;
-};
-
-// 4. Update root classes when theme changes
-watch(isDarkMode, (dark) => {
+  watch(isDarkMode, (dark) => {
   const root = document.documentElement;
   root.classList.toggle('dark', dark);
   root.classList.toggle('light', !dark);
-  root.style.setProperty('--filter', dark ? 'invert(1)' : 'invert(0)');
-  root.style.setProperty('--link', dark ? 'invert(0)' : 'invert(1)');
-  root.style.setProperty('--txtColor', dark ? '#2c3e50' : '#2c3e50');
+
 
 
 
 });
+};
+
+// 4. Update root classes when theme changes
+
 
 // 5. Initialize theme on mount
 onMounted(() => {

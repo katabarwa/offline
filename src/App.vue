@@ -74,7 +74,7 @@ onMounted(() => {
 
   <header>
 
-      <a  href="https://www.instagram.com/jas.offline/"> 
+      <a  href="https://www.instagram.com/jas.offline/" target="_blank"> 
         <img alt="Offline Logo" class="logo" src="@/assets/jassy.jpg" height="25"/>
       </a>
       <h1 class="email">

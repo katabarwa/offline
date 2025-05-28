@@ -83,8 +83,8 @@ onMounted(() => {
 
       
       <div class="aboutTimeWrapper">
-        <h3 class="about">Jesse Katabarwa is a creative technologist, an art director, type designer working in the field of visual inter-arts. His work has been exhibited as part of the 100 beste plakate exhibition that took place in Austria, Switzerland and at the Kulturforum in Berlin. He's been awarded for best student work at the Weltformat 14 Plakatfestival in Luzern, Switzerland. His work has been published by multiple magazines such has Pica, Tunica, IDpure, HORT 20 years Comic and Mold Magazine. Some of his work has been screened at Centre Phi, Centre de Design and at la Cinémathèque Québécoise. During his time at SSENSE he was part of an highly creative and radical thinking team and realized projects at the frontier of technology, culture and fashion working with international clients such as David Chipperfield Architects. Worked on an array of activations from visual communication to wayfinding, rebranding, editorial and art direction. Selected clients include Arca, Reebok, Drake Scorpio Tour, Virgil Abloh, SSENSE and 032c.</h3>
-        <h3 class="aboutPortrait">Jesse Katabarwa is a creative technologist, an art director, type designer working in the field of visual inter-arts. His work has been exhibited as part of the 100 beste plakate exhibition that took place in Austria, Switzerland and at the Kulturforum in Berlin.</h3>
+        <h3 class="about">Jesse Katabarwa is a developer, creative director, working at the frontier of technology, culture and fashion from visual communication, wayfinding, rebranding, editorial and art direction.  Selected clients include Arca, Reebok, Drake Scorpio Tour, Virgil Abloh, SSENSE and 032c. His work has been exhibited as part of the 100 beste plakate exhibition that took place in Austria, Switzerland and at the Kulturforum in Berlin as well as presenting work at The New Art Dealers Alliance (NADA), New York Art Book Fair and Los Angeles Art Book Fair. He's been awarded for best student work at the Weltformat 14 Plakatfestival in Luzern, Switzerland and was published in Mold Magazine, Pica, Tunica, IDpure, HORT 20 years Comic.</h3>
+        <h3 class="aboutPortrait">Jesse Katabarwa is a developer, creative director, working at the frontier of technology, culture and fashion from visual communication, wayfinding, rebranding, editorial and art direction. Selected clients include Arca, Reebok, Drake Scorpio Tour, Virgil Abloh, SSENSE and 032c.</h3>
           <div @click="toggleColorScheme" class="timeWrapper">
             <div class="darkMode">
               <svg  version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 180 180" style="enable-background:new 0 0 180 180;" xml:space="preserve"> 
@@ -220,6 +220,7 @@ h3 a:link {
 
 .aboutPortrait {
   display: none;
+  font-size: 12px;
 }
 
 .timeWrapper {

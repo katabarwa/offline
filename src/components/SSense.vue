@@ -52,7 +52,7 @@ const imgStylingObject2 = {width: "66.5vw", height: "60vh", position: "absolute"
                           top: "130vh", left: "35px", mixBlendMode: 'difference', 
                           overflow: "hidden", objectFit: "cover"}
 const coverImgs = ref({ssense:["SSENSE-arca-Cover","SSENSE-margiela","SSENSE-arcadia","SSENSE-arca-Cover"]}) 
-const ssenseH3 = {position: "fixed", bottom: "5px", left: "67vw", lineHeight: 1.14, fontSize: "12px",
+const ssenseH3 = {position: "fixed", bottom: "5px", left: "67vw", lineHeight: 1.14, fontSize: "8px",
 paddingLeft:"35px", marginLeft:"5px"}
  
   

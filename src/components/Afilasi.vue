@@ -46,7 +46,7 @@ const imgStylingObject2 = {width: "66.5vw", height: "60vh", position: "absolute"
                           overflow: "hidden", objectFit: "cover"}
 const coverImgs = ref({afilasi:["afilasi-DIAPHORA","afilasi-Cover","afialsi-elombe005", 
 "afilasi-Genesis", "afilasi-odder", "afilasi-Spread170","afilasi-DIAPHORA"]}) 
-const afilasiH3 = {position: "absolute", top: "42vh", left: "67vw", lineHeight: 1.14, fontSize: "12px", width: "25vw",
+const afilasiH3 = {position: "absolute", top: "42vh", left: "67vw", lineHeight: 1.14, fontSize: "8px", width: "25vw",
 paddingLeft:"35px", marginLeft:"5px"}
 
 console.log(coverImgs.value.afilasi[5])
@@ -63,7 +63,7 @@ console.log(coverImgs.value.afilasi[5])
 
 </div>
     <h3 id="h3" :style= afilasiH3 >
-        Black Experience Isn't A Spectacle is an Afrocentric Referential Catalog, Concept & Design by 
+      Concept & Design for Black Experience Isn't A Spectacle is an Afrocentric Referential Catalogue. More to see at <br>
         <a href="https://j-uk.art" target="_blank" rel="noopener">j-uk.art</a>
    </h3>
   </template>

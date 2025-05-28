@@ -64,7 +64,7 @@ console.log(coverImgs.value.afilasi[5])
 </div>
     <h3 id="h3" :style= afilasiH3 >
       Concept & Design for Black Experience Isn't A Spectacle is an Afrocentric Referential Catalogue. More to see at <br>
-        <a href="https://j-uk.art" target="_blank" rel="noopener">j-uk.art</a>
+        <a href="https://j-uk.art"  rel="noopener">j-uk.art</a>
    </h3>
   </template>
 
